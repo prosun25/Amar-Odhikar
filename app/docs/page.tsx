@@ -1,4 +1,5 @@
 "use client";
+import JudgeInfo from "./JudgeInfo";
 import { useDemoMode } from "@/lib/useDemoMode";
 import { useEffect, useState } from "react";
 import Link from "next/link";
@@ -177,6 +178,7 @@ export default function DocsPage() {
           </section>
         </div>
       </div>
+      <JudgeInfo />
     </>
   );
 }
